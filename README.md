@@ -81,7 +81,6 @@ The following screenshots demonstrate the application's interface and major func
   </tr>
 </table>
 
-*Replace the image paths with the actual screenshots available in the repository. Remove any screenshot entries for features not demonstrated by the application.*
 
 ## Execution Video
 
@@ -101,16 +100,15 @@ The system was tested to demonstrate its primary functionalities, including:
 - Exporting clinical information into PDF and Excel formats.
 - Generating QR-based access to prescription information.
 
-*Quantitative performance results can be added when measured evaluation data is available.*
 
 ## Project Documentation
 
 Additional project documentation is available below.
 
 - [Project Report](docs/Report.pdf)
-- [Research Paper](docs/MediNoteAI Paper.pdf)
+- [Research Paper](docs/MediNoteAIPaper.pdf)
 
-*Include only the documents that are available and approved for public sharing.*
+
 
 ## My Contributions
 
